@@ -1,0 +1,14 @@
+/episodes/
+/media/
+/renders/
+node_modules/
+__pycache__/
+.DS_Store
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
