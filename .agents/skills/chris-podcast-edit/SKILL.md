@@ -81,7 +81,7 @@ Drive timing from composition frames and fps. Hold the finished graphic through 
 
 ## Caption and deliver
 
-Save each finished video as `Episode [number] - [main topic].mp4` under `Episode [number] - Finished clips/Landscape/`. Keep the working transcript and timed dialogue in the editable project. The episode’s only publishing note is the social captions file.
+Save each finished video under `Episode [number] - Finished clips/Landscape/`. Put the clip title in parentheses after the episode number and a spaced hyphen, as in `Episode 43 - (Buying Below Replacement Cost).mp4`. Use the same filename in the editable project’s render command. Keep the working transcript and timed dialogue in the editable project. The episode’s only publishing note is the social captions file.
 
 Break captions at natural phrase boundaries, usually one or two lines. Keep numbers with units and highlight the few words that carry the point, timed to speech. Maintain contrast across changing shots. Place captions clear of faces, source text, chart labels and platform controls.
 
