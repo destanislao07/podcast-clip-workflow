@@ -1,9 +1,17 @@
 ---
 name: chris-podcast-edit
-description: Edit Chris Drzyzga’s Bitcoin and commercial real estate podcast into 16:9 landscape magazine-style clips in Remotion. Pair each finished clip with an X post and a LinkedIn post in Chris’s voice, collected in one copy-and-paste note per episode.
+description: Edit Chris Drzyzga’s Bitcoin and commercial real estate podcast into 16:9 Remotion clips with full-width paper-cutout B-roll, explanatory animated infographics and sound timed to transitions. Pair each finished clip with an X post and a LinkedIn post in Chris’s voice, collected in one copy-and-paste note per episode.
 ---
 
 # Chris Drzyzga podcast edits
+
+## Use the C19 edit as the default for new clips
+
+Open briefly on the live panel to establish Chris. On the first concrete phrase, give the full width of the landscape picture to the B-roll. Carry the explanation through changes in the artwork, with captions and a compact strip of labeled live cameras in the footer. Return to the large panel when Chris’s delivery carries a qualification or the final line. Episode 43’s C19 used this layout for about 46 of 57 seconds. Choose each new cut’s timing from its dialogue and the time the viewer needs to read the result.
+
+- **Let the object explain the term.** In C19, a street photograph of an illustrative apartment building became a paper cutout. On “replacement cost,” its roof, upper floors and street level pulled apart over a blueprint, showing what would have to be rebuilt. Choose a subject from the new clip and give its layers a comparable job.
+- **Give each claim its own graphic.** C19 marked 25% and 35% on a ruler as Chris spoke each endpoint, identifying the range as an estimate from reports he cited. For his personal buying rule, ten equal $10,000 blocks represented $100,000 of replacement cost per apartment. Three separated when he said “$70,000 or less,” leaving a gap of **at least $30,000**. On a new topic, animate the comparison, sequence or mechanism Chris actually describes. Preserve the denominator, attribution and qualifications in both the graphic and the caption.
+- **Score the change on its frame.** On the locked dialogue timeline, mark the spoken word, the frame the artwork starts moving and the frame the new state lands. In C19 a paper sweep led into the blueprint, two ticks marked the range endpoints, and a dry snap landed with the $70,000 offer. Keep the number and its qualifier timed to their spoken words. Leave room around each cue for Chris’s voice and hold the completed graphic long enough to read.
 
 ## Edit with paper-cutout collages, kinetic captions and sound
 
@@ -48,7 +56,7 @@ Import stems as separate Remotion audio layers. Time cues to the visual reveal o
 
 Build the 16:9 landscape master at 1280 × 720 and 30 fps, including for X and LinkedIn. Copy the [approved magazine components](assets/LandscapeMagazine.jsx) into the episode’s Remotion project. Pass the current episode label, headline, muted panel source and verified participant tiles to `LandscapePanel`. The [panel guide](references/landscape-panel.md) includes a worked timing and layout example. Create a square or vertical adaptation when requested, sharing the locked dialogue and recomposing the visuals for that canvas.
 
-Open on the synchronized full panel. Give Chris the largest tile and the other participants smaller tiles clear of the caption band. Return to the group before Chris qualifies a claim, interprets a figure or lands his conclusion. Hold on his face and the other participants through the end of the thought. Use the actual cameras at that moment. Read names and crop positions from the current recording and check for layout changes around screen shares. Adapt the grid to the available speakers. For a solo source, frame Chris at a comfortable head-and-shoulders distance. For audio-only material, use a verified portrait or speaker card.
+Give Chris the largest tile in the full-panel layout. During full-width B-roll and infographics, keep every available speaker visible in the compact strip beside the captions. Use the actual cameras at that moment. Read names and crop positions from the current recording and check for layout changes around screen shares. Adapt the grid to the available speakers. For a solo source, frame Chris at a comfortable head-and-shoulders distance. For audio-only material, use a verified portrait or speaker card.
 
 When a guest thumbnail trades places with another guest or a promotional slide, anchor each name to its own live camera for the whole edit. Use the [panel rebuild guide and tested frame-based helper](references/landscape-panel.md) to carry earlier dialogue trims and camera changes into the landscape cut. Resume the panel at the elapsed dialogue frame on every return.
 
@@ -56,16 +64,16 @@ Use the approved navy (#102447), warm white (#F8F5EB) and secondary yellow (#FFD
 
 Cut away on the words the visual explains. Use the original screen share for a transaction or data point, a licensed view of the named place to establish geography, or a short graphic to show a mechanism. Keep Chris’s voice continuous under muted cutaways. Clearly identify illustrative property footage and credit the asset. Keep the subject, source URL, license and modifications with the asset or its composition in the editable project. Allow time to read a clipping or understand the end state of a graphic before returning to the panel.
 
-Keep the full panel on the words that state the premise and on the sentence that gives Chris’s forecast, including its time horizon. Place an illustrative property shot on a concrete phrase such as the building’s intended use. Put an independently sourced filing on the specific cost it documents and return to Chris before his closing observation.
+Keep the time horizon and condition visible when illustrating a forecast. Place an illustrative property shot on a concrete phrase such as the building’s intended use. Put an independently sourced filing on the specific cost it documents and return to Chris for his closing observation.
 
-When Chris appears to reference an article, identify it from his wording, publisher, figures and recording date. Open the original and verify the passage in context. Crop to the relevant lines or typeset a short exact quotation with publisher and date visible. Animate a marker across the words he discusses, hold for reading time and save the URL. If the source cannot be identified, keep Chris on camera for the claim. Label independently sourced background as context.
+When Chris appears to reference an article, identify it from his wording, publisher, figures and recording date. Open the original and verify the passage in context. Crop to the relevant lines or typeset a short exact quotation with publisher and date visible. Animate a marker across the words he discusses, hold for reading time and save the URL. When Chris cites unnamed research, keep him visible and attribute any chart to his account, as in C19’s “Reports cited by Chris · estimate.” Use a document clipping or quotation only from a verified original. Label independently sourced background as context.
 
 ## Translate the spoken claim into motion
 
 For each graphic, identify the exact clause, what changes, what stays fixed, and whether Chris describes an observation, a mechanism or a conditional outcome. Sketch the opening and closing states in words. Use his spoken premise to introduce the first state and his conclusion to cue the second. Keep Chris on screen if the relationship or its evidence is unclear.
 
 - **Property valuation.** If Chris explains that a higher cap rate implies a lower valuation at constant net operating income, pin net operating income in place, highlight the cap-rate denominator in the valuation formula, then reveal the lower implied value. Use numbers only when supplied or explicitly labeled as an illustration.
-- **Purchase discounts and costs.** A lower acquisition price provides an initial cushion. To illustrate recurring expenses, fix annual property revenue and move one boundary between operating expenses and net operating income. Label the figures as an example and let the viewer read both end states. Keep the purchase-price percentage and Chris’s forecast horizon on the panel with his spoken qualifications. Use an owner’s dated filing as a historical example only within the portfolio and period it describes.
+- **Purchase discounts and costs.** A lower acquisition price provides an initial cushion. To illustrate recurring expenses, fix annual property revenue and move one boundary between operating expenses and net operating income. Label the figures as an example and let the viewer read both end states. Keep the purchase-price percentage, forecast horizon and spoken qualifications with the relevant graphic. Use an owner’s dated filing as a historical example only within the portfolio and period it describes.
 - **Bitcoin supply.** If he describes a halving, visualize the block subsidy before and after the event as two labeled amounts per block. Keep existing coins out of the shrinking graphic. Moving a total-supply gauge downward would change the meaning.
 - **Market comparisons.** Align dates and units before animating two series. For a forecast, distinguish the projected segment with a dashed line and an on-screen condition. If Chris gives only a qualitative view, use a labeled directional annotation without inventing a price path.
 
