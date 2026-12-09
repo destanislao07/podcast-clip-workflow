@@ -5,6 +5,19 @@ description: Edit Chris Drzyzga’s Bitcoin and commercial real estate podcast i
 
 # Chris Drzyzga podcast edits
 
+## Edit with paper-cutout collages, kinetic captions and sound
+
+Once a clip is selected and its dialogue is locked, mark the word that introduces a person or object, the turn in Chris’s reasoning, and the line that pays it off. Use the first for a visual cutaway, the second for a change of picture or sound, and the last for a caption the viewer can remember. Let Chris finish the thought on camera. The timing examples below are on the 31-second [When Shift Happens reference reel](https://www.instagram.com/reel/C8ncO_aSmfN/).
+
+- **Build the joke or explanation into the image.** Around 7.8 seconds, “the dean” brings up a suited figure with a question mark for a face. Around 10.6 seconds, the picture spins into a skull on a laptop as the story turns to working until death. For Chris, build an original Vox-style editorial collage around an equally specific phrase. Start with a warm paper ground. Layer a cutout photo with an irregular edge, a shallow contact shadow and one foreground clipping that changes the meaning. Give each piece its own Remotion layer so it can slide, pivot or overlap another piece on the spoken cue.
+- **Let an object carry the transition.** Around 19.1–19.9 seconds, an oversized gold coin crosses the lens and reveals a trading screen. Use the same technique with an object from Chris’s story. For example, when he explains how expenses can eat up a purchase discount, bring a cutout building onto a sale tag on “discount.” Slide an expense bill over the tag as he names the cost. Let the bill fill the frame to reveal the relevant line from a verified filing, or use a clearly illustrative bill with no invented figures. Hold long enough to read it and cut back to Chris for his qualification.
+- **Give ordinary speech and the payoff different typography.** Carry short, bold white phrases in a consistent reading position across camera shots and inserts. Around 16.3–17.1 seconds, “that’s really the mission” grows into a three-line condensed title. The middle line leans forward in italics and the final word lands in red. Around 27–28 seconds, a number builds first and its unit completes the composition. For Chris, replace the ordinary caption on that beat with one stacked title, reveal each part on its spoken word, and use the show’s yellow for the decisive word. Keep the face and source text clear, hold the completed phrase or number with its unit, then resume the regular caption band.
+- **Score the movement.** A short low impact recurs around 7.8, 10.6, 21.7 and 30.1 seconds. A brighter rise ends near 16.2 seconds, just before the stacked title, and a lower accent accompanies the coin wipe. Use original cues on separate tracks. Time the rise to the approach and the impact to the frame where the new image takes over. A paper slide can have a brief dry rustle that ends as the clipping settles. Leave space between accents so a quiet cut back to Chris or a figure delivered in his own voice still carries weight.
+
+Preview the cutaway with its lead-in and the return to Chris at normal speed. With sound off, check that the collage explains the phrase and the completed caption can be read on a phone. With sound on, check that the accent lands with the picture and Chris’s consonants, numbers and qualifications remain audible.
+
+## Episode workspace
+
 Work in the episode folder on the current device. Use Remotion for composition, preview and rendering. When the Remotion skills are available, consult their creation, markup and caption guides while building the edit.
 
 Keep every episode’s raw clips through delivery and storage cleanup until the user explicitly confirms that Chris has approved deleting those clips. Apply that confirmation only to the episode and clips it covers.
