@@ -4,13 +4,13 @@ Two Codex skills turn long conversations into social clips. Both start by findin
 
 | Use this skill | When to choose it |
 | --- | --- |
-| [$chris-podcast-edit](.agents/skills/chris-podcast-edit/SKILL.md) | Chris Drzyzga’s show. Find `@ChrisDrz`, rank seven clips for X and LinkedIn, edit in the approved navy-and-yellow landscape style, and deliver both posts for every clip in one episode note. |
+| [$chris-podcast-edit](.agents/skills/chris-podcast-edit/SKILL.md) | Chris Drzyzga’s show. Find `@ChrisDrz`, rank up to seven clips for X and LinkedIn, and edit the selections in the approved 1080p landscape style with graded cameras, paper-cutout graphics and a restrained documentary score. Deliver both posts for each clip in one episode note. |
 | [$podcast-to-clips](.agents/skills/podcast-to-clips/SKILL.md) | Any show. Set the speakers, audience, shortlist size, platforms, visual style and approval process in a [show profile](.agents/skills/podcast-to-clips/references/show-profile-template.md). |
 
 ### Use the skills on another device
 
 1. Sign in to GitHub with the account that has access to this repository. On the repository page, choose **Code → Download ZIP** and extract it, or clone the repository with Git if you want to pull future updates.
-2. Open the extracted or cloned folder in Codex as a project. Both skills are already in its `.agents/skills/` directory. To use just one in an existing project, copy that skill’s entire folder into the project’s `.agents/skills/` directory.
+2. Open the extracted or cloned folder in Codex as a project. Both skills are in its `.agents/skills/` directory. For Chris’s workflow alone, copy the entire `chris-podcast-edit` folder into an existing project’s `.agents/skills/` directory. If you use the general skill with its Chris profile, copy both folders so the profile can open the same template and sound generator.
 3. Add the new recording to a local `episodes/` folder in the project, or give Codex its location on this device. For Chris, try the prompt below. For another show, supply its profile and invoke `$podcast-to-clips`.
 
 > Use $chris-podcast-edit for this episode. Find every complete point from @ChrisDrz, list its original start and end timestamps and topic, then rank the seven best for X and LinkedIn. Deliver the shortlist first.
@@ -50,6 +50,8 @@ flowchart LR
 **Raw-clip retention runs through all three stages.** Keep every raw excerpt after delivery. Delete only the clips covered by the user’s explicit confirmation that the designated approver authorized their deletion. For Chris’s show, the user relays Chris’s approval. A finished or published clip can still have retained raw footage.
 
 ### An example from Chris’s show
+
+Episode 43’s *Buying Below Replacement Cost* sets the finishing standard. All four speakers stay visible as a paper apartment facade separates into floors and ten $10,000 units illustrate Chris’s $70,000-or-less offer. Ivory paper, dark teal shadows and muted gold connect the scenes. Felt piano, low strings and short paper sounds leave room for the figures. [View four frames from the approved edit](.agents/skills/chris-podcast-edit/assets/c19-finish.jpg).
 
 For Episode 42, the raw underwriting excerpt ran from **14:52.30 to 16:46.98** on the full recording. It ranked first because Chris poses a question buyers face after a distressed purchase. The edit used property footage when he described the discount and returned to the full panel when he challenged the buyer’s assumptions. The final clip ran **1:08.87** and received one X post and one LinkedIn post.
 
