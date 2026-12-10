@@ -42,7 +42,7 @@ Add nameplates, timed captions and cutaways in the composition. For a solo episo
 
 Choose the cleanest mic channel and apply the same retained ranges to its audio. Trim at low-energy boundaries, add a short fade where a splice clicks, and leave space for the end of the last word. Match gain across takes before applying gentle noise reduction or compression. Mute camera audio when adding the restored stem.
 
-For Chris’s show, use the [Chris scoring instructions and generator](../../chris-podcast-edit/SKILL.md#restore-chriss-voice-and-score-the-edit) for the felt-piano and low-string bed and its paper and desk cues.
+For Chris’s show, follow the [Chris scoring guide](../../chris-podcast-edit/SKILL.md#restore-chriss-voice-and-score-the-edit) for the selected episode track, dialogue levels and frame-timed paper and desk cues. It also covers the original documentary score for edits where the user has left music selection open.
 
 For a show that calls for a bright instrumental bed, the [audio helper](../scripts/editorial_audio.py) generates three original 48 kHz WAV files. Run it from the skill directory with the locked cut’s duration in seconds, for example `python3 scripts/editorial_audio.py public/score --seconds 42.5`. Mix `market-bed.wav` below speech. Use `paper-reveal.wav` for an excerpt and `data-tick.wav` for a decisive data reveal when appropriate. For a different show, choose the sound specified in its profile.
 

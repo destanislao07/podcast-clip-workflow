@@ -54,15 +54,17 @@ Track source in/out times for each retained segment. Derive dialogue, A-roll and
 
 Audition a quiet phrase, a loud phrase and a gap on the original track. Pick the clearest mic channel. Work on a separate, time-aligned dialogue stem. Match gain between takes first. For low rumble, audition a high-pass around 65–80 Hz. For steady hiss, sample room tone and start with light noise reduction. De-ess harsh consonants selectively. If level swings still obscure words, start around 2:1 compression and aim for 2–4 dB of reduction on louder phrases. Compare each pass at matched loudness. Back off when breaths pump, consonants smear or Chris loses vocal weight. Retain natural room tone through splices. Mute the camera track when using the processed stem.
 
-Score the explanation like a financial documentary. Use sparse felt piano, sustained low strings and gentle harmonic movement. Let Chris set the pace. Generate original WAV stems with the bundled [editorial audio generator](scripts/editorial_audio.py), passing a project-local output directory and `--seconds` equal to the locked cut duration. Place soft paper slides, desk taps or a muted impact at selected visual landings. Ease the bed down before figures, caveats and the closing thought.
+Use the track the user has selected for the episode. For Episode 43, look in the local project for `The BEST Podcast Interview background music No Copyright - Copyright Free Music - Background Music For Videos.mp3`. Rank 1 uses one continuous passage starting at 00:40. For each new clip, choose a steady passage long enough for the locked dialogue, record its source offset in the project, and fade the bed through the close. If the selected file is missing, ask where to find it. When the user has left music selection open, the bundled [editorial audio generator](scripts/editorial_audio.py) can supply an original felt-piano and low-string bed.
 
-For a 42.5-second cut, run this from the repository root, substituting the edit project’s score directory and duration. The helper writes the bed to `market-bed.wav` and prints the time of the peak in each one-shot. Start `paper-reveal.wav` or `data-tick.wav` early enough for its peak to meet the intended animation frame.
+Place soft paper slides, desk taps or muted impacts on selected visual landings. To generate the paper and desk cues for a supplied track, run this from the repository root with the edit project’s score directory. The helper prints the time of each cue’s peak. Start the sound early enough for its peak to meet the animation frame.
 
 ```sh
-python .agents/skills/chris-podcast-edit/scripts/editorial_audio.py "episodes/example/public/score" --seconds 42.5
+python .agents/skills/chris-podcast-edit/scripts/editorial_audio.py "episodes/example/public/score" --cues-only
 ```
 
-Keep dialogue, music and effects as separate editable stems. Play them once, either as individual layers or through a time-aligned stereo master with the camera audio muted. Start the backing roughly 18–24 dB below Chris during speech. Check names, numbers and soft phrase endings on a small speaker and in mono. Measure the exported AAC, aiming near −16 LUFS integrated and at or below −1 dBTP. Keep the approved score stems with the edit so later changes to the house sound preserve its mix on a rebuild.
+For a composed bed, replace `--cues-only` with `--seconds` and the locked duration, such as `--seconds 42.5`. This also writes `market-bed.wav`.
+
+Keep dialogue, music and effects as separate editable stems. Compare time-aligned 200 ms RMS windows of dialogue and music at their mix gains during active speech. Aim for a median voice lead of about 20 dB. The approved C19 mix measured 22 dB at the median and roughly 16 dB at the quieter tenth percentile. Ride the music down under softer phrases, key figures and the final qualification. If the track masks consonants, try a shallow, broad midrange cut on the music. Audition the opening, figures and closing line in mono and on a small speaker. Measure the exported AAC, aiming near −16 LUFS integrated and at or below −1 dBTP. Play each stem once, with camera audio muted, and retain the approved stems and mix settings in the local edit project.
 
 ## Use the landscape template for every new clip
 

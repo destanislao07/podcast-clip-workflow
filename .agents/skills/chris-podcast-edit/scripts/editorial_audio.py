@@ -155,12 +155,17 @@ def write_cue(path, seconds, kind):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
-    parser.add_argument('--seconds', type=float, required=True)
+    parser.add_argument('--seconds', type=float, help='Duration of the generated music bed.')
+    parser.add_argument('--cues-only', action='store_true',
+                        help='Generate the transition sounds for use with an existing music track.')
     args = parser.parse_args()
-    if not math.isfinite(args.seconds) or args.seconds < .1:
+    if args.seconds is not None and (not math.isfinite(args.seconds) or args.seconds < .1):
         parser.error('Provide a duration of at least 0.1 seconds.')
+    if args.seconds is None and not args.cues_only:
+        parser.error('Supply --seconds for a composed bed, or --cues-only for transition sounds.')
     args.output.mkdir(parents=True, exist_ok=True)
-    write_bed(args.output / 'market-bed.wav', round(RATE * args.seconds))
+    if not args.cues_only:
+        write_bed(args.output / 'market-bed.wav', round(RATE * args.seconds))
     write_cue(args.output / 'paper-reveal.wav', .24, 'paper')
     write_cue(args.output / 'data-tick.wav', .14, 'desk')
 

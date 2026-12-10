@@ -51,7 +51,7 @@ flowchart LR
 
 ### An example from Chris’s show
 
-Episode 43’s *Buying Below Replacement Cost* sets the finishing standard. All four speakers stay visible as a paper apartment facade separates into floors and ten $10,000 units illustrate Chris’s $70,000-or-less offer. Ivory paper, dark teal shadows and muted gold connect the scenes. Felt piano, low strings and short paper sounds leave room for the figures. [View four frames from the approved edit](.agents/skills/chris-podcast-edit/assets/c19-finish.jpg).
+Episode 43’s *Buying Below Replacement Cost* sets the finishing standard. All four speakers stay visible as a paper apartment facade separates into floors and ten $10,000 units illustrate Chris’s $70,000-or-less offer. Ivory paper, dark teal shadows and muted gold connect the scenes. Chris sits about 21 dB above the selected interview music during both dollar figures, with soft paper and desk cues timed to the artwork. The Episode 43 music file lives in the local project. [View four frames from the approved edit](.agents/skills/chris-podcast-edit/assets/c19-finish.jpg).
 
 For Episode 42, the raw underwriting excerpt ran from **14:52.30 to 16:46.98** on the full recording. It ranked first because Chris poses a question buyers face after a distressed purchase. The edit used property footage when he described the discount and returned to the full panel when he challenged the buyer’s assumptions. The final clip ran **1:08.87** and received one X post and one LinkedIn post.
 
