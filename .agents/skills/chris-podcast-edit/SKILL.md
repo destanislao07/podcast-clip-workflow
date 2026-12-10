@@ -99,6 +99,8 @@ Drive timing from composition frames and fps. Hold the finished graphic through 
 
 Save each finished video under `Episode [number] - Finished clips/Landscape/`. Form the filename from the episode number, a spaced hyphen and the plain clip title, as in `Episode 43 - Buying Below Replacement Cost.mp4`. Use the same filename in the editable project’s render command. Keep the working transcript and timed dialogue in the editable project. The episode’s only publishing note is the social captions file.
 
+Keep one current finished MP4 per clip and requested format. For a revision, render to a temporary file on the same volume and complete the picture and sound checks before replacing the existing master in one atomic operation. Verify the delivered file matches the checked render, then delete superseded edited exports for that clip, including copies under earlier titles. Identify them from the clip ID or source interval. Preserve the episode recording, raw clips and editable project assets.
+
 Break captions at natural phrase boundaries, usually one or two lines. Keep numbers with units and highlight the few words that carry the point, timed to speech. Maintain contrast across changing shots. Place captions clear of faces, source text, chart labels and platform controls.
 
 Preview the complete edit in Remotion Studio. Listen for clipped syllables and abrupt room-tone changes. Watch muted at phone size to check that the graphic, its attribution and its qualifier remain legible. For the post-ready MP4, use H.264, Rec.709, `yuv420p` and 48 kHz stereo AAC. C19’s Remotion render flags were `--codec=h264 --color-space=bt709 --pixel-format=yuv420p --crf=15 --image-format=png --audio-codec=aac --audio-bitrate=320k`.
